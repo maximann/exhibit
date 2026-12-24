@@ -21,3 +21,8 @@ Each deck is a simulated 30-minute sales call:
   - Typefaces: Space Grotesk (headings), Inter (body), JetBrains Mono (evidence tags).
   - Type scale: 120/72/44/32/24.
 - **Shared slides:** if you change a `co-*` slide, copy it to all three decks.
+
+## Status (2026-12-23)
+- **Simulated buyer reviews** are in `docs/reviews/`. All three decks scored 4/10, which led to north star v1 (`docs/north-star.md`).
+- **Honesty fixes applied to the shared slides:** solo founder stated, demo status labelled, calibrated claims, runs in your environment.
+- **Pitch and demo slides** have not been reworked to v1 yet. Next deck pass: lead with the moment of change (drift, PR check, dated snapshot) and calibrated ratings; drop trust room, badge, allowlist and QBR as hero screens.
