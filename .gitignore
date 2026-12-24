@@ -1,0 +1,4 @@
+.DS_Store
+decks/**/preview.html
+decks/assets/*.png
+node_modules/
