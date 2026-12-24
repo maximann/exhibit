@@ -1,0 +1,28 @@
+<section id="b-scan">
+<p class="eyebrow">Demo 1 of 5 · Scan</p>
+<p class="demo-title">One command. Forty-one checks. Two things to fix.</p>
+<div class="demo">
+<div class="app">
+<div class="app-bar"><div class="dots"><span></span><span></span><span></span></div><p class="crumb" style="font-size:24px;">~/acme-mcp · <b>zsh</b></p></div>
+<div class="app-main">
+<p class="code"><span class="c">$</span> npx exhibit-mcp scan https://mcp.acmenotes.com
+<span class="c">acme-mcp · 6 tools · July 2026 spec revision · 41 checks</span>
+
+<span class="k">PASS</span>  conformance   stateless transport, tool schemas valid
+<span class="k">PASS</span>  passthrough   client tokens are not forwarded upstream
+<span class="k">WARN</span>  poisoning     search_notes: description contains instructions
+<span class="k">FAIL</span>  auth          Dynamic Client Registration only, no CIMD
+<span class="k">FAIL</span>  scopes        export_notes asks notes:admin, uses notes:read
+
+38 passed · 1 warning · 2 failed
+<span class="c">Report written to ./exhibit-report.json</span></p>
+</div>
+</div>
+<div class="notes">
+<div class="note"><p><b>Open source.</b> Read every test. Nothing leaves your machine.</p></div>
+<div class="note"><p><b>The questions buyers ask.</b> Tool poisoning, over-broad scopes, token passthrough, spec conformance.</p></div>
+<div class="note"><p><b>No account.</b> Point it at a URL or a local server and run it.</p></div>
+</div>
+</div>
+<aside>Say: “This is free and you can run it right after this call.” Point at the auth line: the DCR-to-CIMD migration is the one every server has to do. Ask: “Which of these would your team already know about?” Stress that the scanner is deterministic: the same server gives the same result.</aside>
+</section>

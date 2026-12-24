@@ -1,0 +1,23 @@
+<section id="b-pr">
+<p class="eyebrow">Demo 2 of 5 · PR findings</p>
+<p class="demo-title">The finding shows up on the pull request that caused it.</p>
+<div class="demo">
+<div class="app">
+<div class="app-bar"><div class="dots"><span></span><span></span><span></span></div><p class="crumb" style="font-size:24px;">acme / acme-mcp / pull / <b>#212 Add export_notes tool</b></p></div>
+<div class="app-main">
+<div style="display:flex; justify-content:space-between; align-items:center;"><h3>exhibit-mcp · check on commit 4c1e9a2</h3><span class="pill gap">1 failed</span></div>
+<div class="app-row"><p class="grow"><b>Over-broad scope on export_notes</b><br><span class="muted">Requests notes:admin. The handler only reads notes.</span></p><span class="pill gap">Fail</span></div>
+<div class="app-row"><p class="grow"><b>Tool description for export_notes</b><br><span class="muted">No hidden instructions. Schema is valid.</span></p><span class="pill ok">Pass</span></div>
+<p class="code"><span class="c"># Suggested change · tools/export_notes.yaml</span>
+- scopes: [notes:admin]
+<span class="k">+ scopes: [notes:read]</span>   <span class="c"># all the handler uses</span></p>
+</div>
+</div>
+<div class="notes">
+<div class="note"><p><b>A GitHub Action.</b> A few lines of workflow YAML. No new dashboard to watch.</p></div>
+<div class="note"><p><b>A fix, not just a flag.</b> Each finding names the tool and suggests the change.</p></div>
+<div class="note"><p><b>Your call.</b> Block the merge or only warn. You set the policy.</p></div>
+</div>
+</div>
+<aside>The point is that regressions get caught by the developer who made them, the same day. Ask: “Who reviews a new tool’s scopes today before it ships?” Stress that this runs on their CI with no write access needed from us.</aside>
+</section>
